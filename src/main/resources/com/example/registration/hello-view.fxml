@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" alignment="CENTER" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.registration.HelloController">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Registration Form" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="firstNameField" promptText="First Name"/>
+    <Label fx:id="firstNameStatus" textFill="black"/>
+
+    <TextField fx:id="lastNameField" promptText="Last Name"/>
+    <Label fx:id="lastNameStatus" textFill="black"/>
+
+    <TextField fx:id="emailField" promptText="Email (Farmingdale only)"/>
+    <Label fx:id="emailStatus" textFill="black"/>
+
+    <TextField fx:id="dobField" promptText="MM/DD/YYYY"/>
+    <Label fx:id="dobStatus" textFill="black"/>
+
+    <TextField fx:id="zipField" promptText="Zip Code"/>
+    <Label fx:id="zipStatus" textFill="black"/>
+
+    <Button fx:id="addButton" text="Add" disable="true" onAction="#handleAdd"/>
+
+</VBox>
